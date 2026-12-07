@@ -2,19 +2,19 @@
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>Michael Workspace</title>
+        <title>PageVault</title>
         <item>
-            <title>1.2.0</title>
-            <pubDate>Mon, 23 Nov 2026 12:19:31 -0500</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <title>1.2.1</title>
+            <pubDate>Mon, 07 Dec 2026 16:43:08 -0500</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>What Is New</h2><p>Company Tracking organizes geography, infringement and suitable venue assessments, licensing, rounds, and GHIPLAW review. Combined filters and Export Filtered CSV produce matching company lists. Existing evidence and financial records are preserved.</p>
+            <description><![CDATA[<h2>What Is New</h2><p>The app is now named PageVault. Existing evidence, financial records, company tracking, and automatic updates are preserved.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.0/MichaelWorkspace-1.2.0.zip" length="103419280" type="application/octet-stream" sparkle:edSignature="pb4vuC0hdqworyZj0+BBQdLWO7evWhUidJrkqyIiRb0SlVZ9X9AD3RzgAMvIxFI/ZExiynIGHA66/W1ViePUBg=="></enclosure>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.1/MichaelWorkspace-1.2.1.zip" length="103396465" type="application/octet-stream" sparkle:edSignature="Q1IDNOlfY1m+hCc19oW7aHLzKSGe3qzPPS40PIFh8kZb27pZz6zyPlDAoIz+oy/S3iAS1yrLcn6VR6ADdcHdAQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WLJm4ovq3QZ1eOlZITZrYOlTya0HNRg1aI6ZgAZRIV5ddWsMt2laeJ72SWFpL8nKEkHvW+UJNCRAhaRg+EY0BQ==
-length: 1405
+edSignature: dcVmsOblQT5nbqrOk2GEDrdSsQVexwgN2k7F86x1fuUJDSyuMYd4E2xbaD46kcHIt7QYH9SJ+FqthitPGPBOAw==
+length: 1272
 -->

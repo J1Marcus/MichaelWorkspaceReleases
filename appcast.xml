@@ -1,8 +1,20 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>PageVault</title>
+        <item>
+            <title>1.2.2</title>
+            <pubDate>Wed, 09 Dec 2026 18:43:12 -0500</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>What Is New</h2><p>PageVault has a new app icon. Your evidence, records, company tracking and automatic updates are unchanged.</p>
+]]></description>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.2/MichaelWorkspace-1.2.2.zip" length="103152591" type="application/octet-stream" sparkle:edSignature="werlHBiphWYdaoidj4kulZ+/1t0fzTKwCdO7DR9O1cFUlOZocLzJEBAPx7mbAGruxQ/dx7VD83F7HxJpd17/Dw=="/>
+        </item>
         <item>
             <title>1.2.1</title>
             <pubDate>Mon, 07 Dec 2026 16:43:08 -0500</pubDate>
@@ -11,10 +23,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>The app is now named PageVault. Existing evidence, financial records, company tracking, and automatic updates are preserved.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.1/MichaelWorkspace-1.2.1.zip" length="103396465" type="application/octet-stream" sparkle:edSignature="Q1IDNOlfY1m+hCc19oW7aHLzKSGe3qzPPS40PIFh8kZb27pZz6zyPlDAoIz+oy/S3iAS1yrLcn6VR6ADdcHdAQ=="></enclosure>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.2/MichaelWorkspace-1.2.1.zip" length="103396465" type="application/octet-stream" sparkle:edSignature="Q1IDNOlfY1m+hCc19oW7aHLzKSGe3qzPPS40PIFh8kZb27pZz6zyPlDAoIz+oy/S3iAS1yrLcn6VR6ADdcHdAQ=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: dcVmsOblQT5nbqrOk2GEDrdSsQVexwgN2k7F86x1fuUJDSyuMYd4E2xbaD46kcHIt7QYH9SJ+FqthitPGPBOAw==
-length: 1272
+</rss>
+<!-- sparkle-signatures:
+edSignature: 2QYxvcvD/ZC+IhGfX5S6JIUdmlvuF1hVjgQD+Glz2lGfRh5RxBuMBkcgjh5RbCteauiJIJ+711qPqzSu4vw4BA==
+length: 2079
 -->

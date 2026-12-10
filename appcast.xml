@@ -6,6 +6,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>PageVault</title>
         <item>
+            <title>1.2.5</title>
+            <pubDate>Thu, 10 Dec 2026 00:07:00 -0500</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>What Is New</h2><p>Company records now match Michael&#x27;s list: USA (T or NT), infringement (fully or in part), candidate ranking 1 to 5, in litigation, rejected by law firm, Licensed USA, Europe and Licensed Europe, with filters for each. Earlier answers are kept and shown where they could not be carried over, and a copy of the library is saved before the update changes anything.</p>
+]]></description>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.5/MichaelWorkspace-1.2.5.zip" length="103238004" type="application/octet-stream" sparkle:edSignature="mM+iQ4AGc3ryGz69/ceJ2rSGKbGv76uVP0x8dCDt1zbHjZxhhMgBdWbvqIkCY9oPvicTVhfPQt9wAFg2h0pfAg=="/>
+        </item>
+        <item>
             <title>1.2.4</title>
             <pubDate>Wed, 09 Dec 2026 23:16:00 -0500</pubDate>
             <sparkle:version>12</sparkle:version>
@@ -13,7 +23,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>Imports of any size: large Page Vault exports are read straight from disk with a progress bar, and running an import again skips captures already saved.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.4/MichaelWorkspace-1.2.4.zip" length="103227608" type="application/octet-stream" sparkle:edSignature="W3peINtyfOJaqe1l0DGrj+9+m9CNedLo04/a3RvbMdggIh1gfoJBvH95pNKyg8tvPQoaoUgtnoZSInR9k7XQDw=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.5/MichaelWorkspace-1.2.4.zip" length="103227608" type="application/octet-stream" sparkle:edSignature="W3peINtyfOJaqe1l0DGrj+9+m9CNedLo04/a3RvbMdggIh1gfoJBvH95pNKyg8tvPQoaoUgtnoZSInR9k7XQDw=="/>
         </item>
         <item>
             <title>1.2.3</title>
@@ -23,21 +33,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>Headings, labels and buttons now use sentence case. Your evidence, records, company tracking and automatic updates are unchanged.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.4/MichaelWorkspace-1.2.3.zip" length="103152521" type="application/octet-stream" sparkle:edSignature="on+qfkRx0ijpIIMEaSYvl4GYd1xAQwhDiM1PM6b8hcnGfxTOQg5pYbeELLsBbR3W3D+6ssmOXTqDb2rnNkHnAQ=="/>
-        </item>
-        <item>
-            <title>1.2.2</title>
-            <pubDate>Wed, 09 Dec 2026 18:43:12 -0500</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2>What Is New</h2><p>PageVault has a new app icon. Your evidence, records, company tracking and automatic updates are unchanged.</p>
-]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.4/MichaelWorkspace-1.2.2.zip" length="103152591" type="application/octet-stream" sparkle:edSignature="werlHBiphWYdaoidj4kulZ+/1t0fzTKwCdO7DR9O1cFUlOZocLzJEBAPx7mbAGruxQ/dx7VD83F7HxJpd17/Dw=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.5/MichaelWorkspace-1.2.3.zip" length="103152521" type="application/octet-stream" sparkle:edSignature="on+qfkRx0ijpIIMEaSYvl4GYd1xAQwhDiM1PM6b8hcnGfxTOQg5pYbeELLsBbR3W3D+6ssmOXTqDb2rnNkHnAQ=="/>
         </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: G5KIcvA6uf3HROpuLQTcTbZj/LSQ8bvfKD95SY0z8IIJew2R7eMNOZ3jPnYPHS9ZrJuiQWWLR6cNo9G3wsTaDw==
-length: 2945
+edSignature: ac7LzzLGe+Nc0fFMXODr24Lfg+dKhZLshGq8qlqlwdNLQjUX3e7ZBWAUzbhZDJ8FyTLXXNg5JHyc/5Q5afWHDA==
+length: 3204
 -->

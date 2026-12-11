@@ -6,6 +6,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>PageVault</title>
         <item>
+            <title>1.2.8</title>
+            <pubDate>Fri, 11 Dec 2026 08:46:49 -0500</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.2.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>What Is New</h2><p>PageVault now runs natively on Apple silicon, so macOS no longer warns about an Intel component. The web address above each page preview is a link that opens the site in your browser.</p>
+]]></description>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.8/MichaelWorkspace-1.2.8.zip" length="63028319" type="application/octet-stream" sparkle:edSignature="/UJ/qtttIJkDaKiIMCXStvhrmCE+UUJOHErpPmsi4xc+q5KfkwHgltxrwXi362bFecKmA/+wIYPvxLn2qRRKAw=="/>
+        </item>
+        <item>
             <title>1.2.7</title>
             <pubDate>Fri, 11 Dec 2026 08:39:53 -0500</pubDate>
             <sparkle:version>15</sparkle:version>
@@ -13,7 +24,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>The web address above each page preview is now a link. Click it to open the site in your browser.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.7/MichaelWorkspace-1.2.7.zip" length="103255175" type="application/octet-stream" sparkle:edSignature="09QrXDvQDGedWNR27/Z7UH7aD9Oe/lRXQBBC/YrTUQqdxwVDIHdZewOuMHL8HAJiRc16hfuIEFDoHy/zJo4ZDA=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.8/MichaelWorkspace-1.2.7.zip" length="103255175" type="application/octet-stream" sparkle:edSignature="09QrXDvQDGedWNR27/Z7UH7aD9Oe/lRXQBBC/YrTUQqdxwVDIHdZewOuMHL8HAJiRc16hfuIEFDoHy/zJo4ZDA=="/>
         </item>
         <item>
             <title>1.2.6</title>
@@ -23,7 +34,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>Evidence records now have quick checkboxes in place of Country and Tags: Texas or not in Texas, infringes fully or in part, candidate ranking 1 to 5, in litigation, rejected by law firm, Licensed USA, Europe and Licensed Europe. Step through records with Previous and Next or the arrow keys, which save as you go. Filter the library by any of these items, or turn on Match all, and export the found records to CSV. Earlier countries and tags are kept and still searchable, and a copy of the library is saved before the update changes anything.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.7/MichaelWorkspace-1.2.6.zip" length="103255402" type="application/octet-stream" sparkle:edSignature="LXJSugKhJaY4FMfbLGKuasCDjArJ403dWigBwQ6usdXV/P7KnGBGHrblZ0jRj3n27q6fbWrP997RDBrTSp/YAg=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.8/MichaelWorkspace-1.2.6.zip" length="103255402" type="application/octet-stream" sparkle:edSignature="LXJSugKhJaY4FMfbLGKuasCDjArJ403dWigBwQ6usdXV/P7KnGBGHrblZ0jRj3n27q6fbWrP997RDBrTSp/YAg=="/>
         </item>
         <item>
             <title>1.2.5</title>
@@ -33,11 +44,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>Company records now match Michael&#x27;s list: USA (T or NT), infringement (fully or in part), candidate ranking 1 to 5, in litigation, rejected by law firm, Licensed USA, Europe and Licensed Europe, with filters for each. Earlier answers are kept and shown where they could not be carried over, and a copy of the library is saved before the update changes anything.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.7/MichaelWorkspace-1.2.5.zip" length="103238004" type="application/octet-stream" sparkle:edSignature="mM+iQ4AGc3ryGz69/ceJ2rSGKbGv76uVP0x8dCDt1zbHjZxhhMgBdWbvqIkCY9oPvicTVhfPQt9wAFg2h0pfAg=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.8/MichaelWorkspace-1.2.5.zip" length="103238004" type="application/octet-stream" sparkle:edSignature="mM+iQ4AGc3ryGz69/ceJ2rSGKbGv76uVP0x8dCDt1zbHjZxhhMgBdWbvqIkCY9oPvicTVhfPQt9wAFg2h0pfAg=="/>
         </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: WWvOZwsa/dYF1fp/tASCl88gQYWLcpIfEbEYqjlKP4qe5EDldnpNMcwQOS5xtaBDP3LlEbDz8v/5pOubCzneDQ==
-length: 3563
+edSignature: wLNFyXPJA/KUUeqFJwQtsLjd4bUIehBhbGsF3uIlDtv4BugZf9qWPqhE5WiFB87iKaOKFetCj7Qh1YHmeKhbDg==
+length: 4532
 -->

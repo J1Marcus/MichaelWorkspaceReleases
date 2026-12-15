@@ -6,6 +6,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>PageVault</title>
         <item>
+            <title>1.2.13</title>
+            <pubDate>Tue, 15 Dec 2026 14:37:20 -0500</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.2.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>What Is New</h2><p>Removes Europe records once (backup saved first), new Record menu with Add, Edit and Save record, and Tidy names.</p>
+]]></description>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.13/MichaelWorkspace-1.2.13.zip" length="63624464" type="application/octet-stream" sparkle:edSignature="PZthDIXY0Cc80NSazIEgaU36SKAxxZ11vcxgYI7PdI3T1UFf54Y8+228k+DsuwrmDQ/r+1VtQyUDwzPLp878BA=="/>
+        </item>
+        <item>
             <title>1.2.12</title>
             <pubDate>Mon, 14 Dec 2026 17:23:50 -0500</pubDate>
             <sparkle:version>20</sparkle:version>
@@ -14,7 +25,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<h2>What Is New</h2><p>Names show without their leading numbers; green update notice and version in the sidebar; Help panel; Clear buttons; one Excel column per tick box; Round and GHIPLAW review columns removed.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.12/MichaelWorkspace-1.2.12.zip" length="63617010" type="application/octet-stream" sparkle:edSignature="i12VGGbnxAgD6BsJBkEXB3w1ISFxkifS4yZyIDmBHQj15iQIHUBoP9RJGWGIZDyD7u03m75Eec3UdJeTXLDXDQ=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.13/MichaelWorkspace-1.2.12.zip" length="63617010" type="application/octet-stream" sparkle:edSignature="i12VGGbnxAgD6BsJBkEXB3w1ISFxkifS4yZyIDmBHQj15iQIHUBoP9RJGWGIZDyD7u03m75Eec3UdJeTXLDXDQ=="/>
         </item>
         <item>
             <title>1.2.11</title>
@@ -25,18 +36,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<h2>What Is New</h2><p>Find a record shows evidence records first with their tags; Reports starts on evidence records; names show without their leading numbers, with a switch to show them; tighter company box and report rows.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.12/MichaelWorkspace-1.2.11.zip" length="63609045" type="application/octet-stream" sparkle:edSignature="GqVdMmgAVOpT+my7g4CDIUMheISn0/u+XmjbPpmgHVtuyRN3Zdt0/iA8hCcEfvqzIt+gtprlceqbLJATvdkJAg=="/>
-        </item>
-        <item>
-            <title>1.2.10</title>
-            <pubDate>Mon, 14 Dec 2026 16:28:14 -0500</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>1.2.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>What Is New</h2><p>Find a record box on every page; new Reports page with PDF and Excel downloads; PDF of a single company record.</p>
-]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.12/MichaelWorkspace-1.2.10.zip" length="63610490" type="application/octet-stream" sparkle:edSignature="I72LdGb6CnoalEnqemZIkNSZ1pWStAcSUmgAWhkdxn4xLFAwS2wASTEvTcWlQxYsZAQLogoPnL6Y1Tjs/k4gCw=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.13/MichaelWorkspace-1.2.11.zip" length="63609045" type="application/octet-stream" sparkle:edSignature="GqVdMmgAVOpT+my7g4CDIUMheISn0/u+XmjbPpmgHVtuyRN3Zdt0/iA8hCcEfvqzIt+gtprlceqbLJATvdkJAg=="/>
         </item>
         <item>
             <title>1.2.7</title>
@@ -46,7 +46,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>The web address above each page preview is now a link. Click it to open the site in your browser.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.12/MichaelWorkspace-1.2.7.zip" length="103255175" type="application/octet-stream" sparkle:edSignature="09QrXDvQDGedWNR27/Z7UH7aD9Oe/lRXQBBC/YrTUQqdxwVDIHdZewOuMHL8HAJiRc16hfuIEFDoHy/zJo4ZDA=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.13/MichaelWorkspace-1.2.7.zip" length="103255175" type="application/octet-stream" sparkle:edSignature="09QrXDvQDGedWNR27/Z7UH7aD9Oe/lRXQBBC/YrTUQqdxwVDIHdZewOuMHL8HAJiRc16hfuIEFDoHy/zJo4ZDA=="/>
         </item>
         <item>
             <title>1.2.6</title>
@@ -56,7 +56,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>Evidence records now have quick checkboxes in place of Country and Tags: Texas or not in Texas, infringes fully or in part, candidate ranking 1 to 5, in litigation, rejected by law firm, Licensed USA, Europe and Licensed Europe. Step through records with Previous and Next or the arrow keys, which save as you go. Filter the library by any of these items, or turn on Match all, and export the found records to CSV. Earlier countries and tags are kept and still searchable, and a copy of the library is saved before the update changes anything.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.12/MichaelWorkspace-1.2.6.zip" length="103255402" type="application/octet-stream" sparkle:edSignature="LXJSugKhJaY4FMfbLGKuasCDjArJ403dWigBwQ6usdXV/P7KnGBGHrblZ0jRj3n27q6fbWrP997RDBrTSp/YAg=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.13/MichaelWorkspace-1.2.6.zip" length="103255402" type="application/octet-stream" sparkle:edSignature="LXJSugKhJaY4FMfbLGKuasCDjArJ403dWigBwQ6usdXV/P7KnGBGHrblZ0jRj3n27q6fbWrP997RDBrTSp/YAg=="/>
         </item>
         <item>
             <title>1.2.5</title>
@@ -66,11 +66,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>Company records now match Michael&#x27;s list: USA (T or NT), infringement (fully or in part), candidate ranking 1 to 5, in litigation, rejected by law firm, Licensed USA, Europe and Licensed Europe, with filters for each. Earlier answers are kept and shown where they could not be carried over, and a copy of the library is saved before the update changes anything.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.12/MichaelWorkspace-1.2.5.zip" length="103238004" type="application/octet-stream" sparkle:edSignature="mM+iQ4AGc3ryGz69/ceJ2rSGKbGv76uVP0x8dCDt1zbHjZxhhMgBdWbvqIkCY9oPvicTVhfPQt9wAFg2h0pfAg=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.13/MichaelWorkspace-1.2.5.zip" length="103238004" type="application/octet-stream" sparkle:edSignature="mM+iQ4AGc3ryGz69/ceJ2rSGKbGv76uVP0x8dCDt1zbHjZxhhMgBdWbvqIkCY9oPvicTVhfPQt9wAFg2h0pfAg=="/>
         </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 0uCqzSG2/Z0EKg0fNToKZHqupunXWaRMa358ZwhLuwZUq9cBKa1LkFxxZgedoXBv1OD0w1onMbnIm0Qg19iYDw==
-length: 6438
+edSignature: Ye9WFneVY7tv/TMQwnnFsAtGb2123WB41Ep3nZuymGbtWAOH8dfZwDZ7oDj9/eUah/BeLegwtYXk4BB7TUTSBg==
+length: 6440
 -->

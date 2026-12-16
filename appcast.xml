@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>PageVault</title>
         <item>
+            <title>1.2.22</title>
+            <pubDate>Wed, 16 Dec 2026 16:39:58 -0500</pubDate>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>1.2.22</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>What Is New</h2><p>Delete a file: remove a Word, Excel, PDF or screenshot file you added to a record by hand. Page Vault captures stay as evidence. Each delete is confirmed first and listed in the Activity record.
+Connect to Claude (Record menu): add and update evidence records from the Claude app on this Mac, by typing or by voice.
+The Evidence library refreshes when PageVault comes back to the front.</p>
+]]></description>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.22/MichaelWorkspace-1.2.22.zip" length="63672543" type="application/octet-stream" sparkle:edSignature="QjWkxryshS4zP9BoH+rscCO83zQ8JXoFI+UazwYzH1ruguhuVnnvP7XsZMJqI+lhsTnrjZjcJaIRmuUX9S48CA=="/>
+        </item>
+        <item>
             <title>1.2.21</title>
             <pubDate>Wed, 16 Dec 2026 15:47:40 -0500</pubDate>
             <sparkle:version>29</sparkle:version>
@@ -15,7 +28,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <description><![CDATA[<h2>What Is New</h2><p>The Evidence library list and search now appear in under a second on large libraries, because captures are indexed by record.
 An open record now shows Original captures, with its count, at the top of the left side, above Tracking and notes.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.21/MichaelWorkspace-1.2.21.zip" length="63657853" type="application/octet-stream" sparkle:edSignature="S64O9WO2OAhh7lW2fghc/BZ7QgurW4LZdmHUYsm/QxX9U9dpXuVRknLhlRHaW5cJfYPecr1wffsu7bISiK4EBw=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.22/MichaelWorkspace-1.2.21.zip" length="63657853" type="application/octet-stream" sparkle:edSignature="S64O9WO2OAhh7lW2fghc/BZ7QgurW4LZdmHUYsm/QxX9U9dpXuVRknLhlRHaW5cJfYPecr1wffsu7bISiK4EBw=="/>
         </item>
         <item>
             <title>1.2.20</title>
@@ -28,18 +41,7 @@ An open record now shows Original captures, with its count, at the top of the le
 Bring in missing captures now also fills an empty record from the export folder with the same name.
 The Evidence library list appears faster.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.21/MichaelWorkspace-1.2.20.zip" length="63657346" type="application/octet-stream" sparkle:edSignature="LeIRSequRfKf8HVmbq2K2solyDgzVux2clOX9K3Xvh5iKSi4EmFoer5mzgdu0Y/4zaXXIMhC9RcujlFnvuyjBw=="/>
-        </item>
-        <item>
-            <title>1.2.19</title>
-            <pubDate>Wed, 16 Dec 2026 13:34:45 -0500</pubDate>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>1.2.19</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>What Is New</h2><p>Word and Excel files are now counted on their own: a record row reads, for example, 2 PDFs, 1 Word document, 1 Excel file. Selecting a Word or Excel file shows its file card right under the toolbar, with no empty grey viewer.</p>
-]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.21/MichaelWorkspace-1.2.19.zip" length="63653837" type="application/octet-stream" sparkle:edSignature="B90+HcOX4s0k4u9YfRQhNaIo7XibSYxQNLCwsECiSttKtee6/LrloujKNXAVtVhVzTGkDUIVb+REGQ+80LbKBg=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.22/MichaelWorkspace-1.2.20.zip" length="63657346" type="application/octet-stream" sparkle:edSignature="LeIRSequRfKf8HVmbq2K2solyDgzVux2clOX9K3Xvh5iKSi4EmFoer5mzgdu0Y/4zaXXIMhC9RcujlFnvuyjBw=="/>
         </item>
         <item>
             <title>1.2.7</title>
@@ -49,7 +51,7 @@ The Evidence library list appears faster.</p>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>The web address above each page preview is now a link. Click it to open the site in your browser.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.21/MichaelWorkspace-1.2.7.zip" length="103255175" type="application/octet-stream" sparkle:edSignature="09QrXDvQDGedWNR27/Z7UH7aD9Oe/lRXQBBC/YrTUQqdxwVDIHdZewOuMHL8HAJiRc16hfuIEFDoHy/zJo4ZDA=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.22/MichaelWorkspace-1.2.7.zip" length="103255175" type="application/octet-stream" sparkle:edSignature="09QrXDvQDGedWNR27/Z7UH7aD9Oe/lRXQBBC/YrTUQqdxwVDIHdZewOuMHL8HAJiRc16hfuIEFDoHy/zJo4ZDA=="/>
         </item>
         <item>
             <title>1.2.6</title>
@@ -59,7 +61,7 @@ The Evidence library list appears faster.</p>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>Evidence records now have quick checkboxes in place of Country and Tags: Texas or not in Texas, infringes fully or in part, candidate ranking 1 to 5, in litigation, rejected by law firm, Licensed USA, Europe and Licensed Europe. Step through records with Previous and Next or the arrow keys, which save as you go. Filter the library by any of these items, or turn on Match all, and export the found records to CSV. Earlier countries and tags are kept and still searchable, and a copy of the library is saved before the update changes anything.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.21/MichaelWorkspace-1.2.6.zip" length="103255402" type="application/octet-stream" sparkle:edSignature="LXJSugKhJaY4FMfbLGKuasCDjArJ403dWigBwQ6usdXV/P7KnGBGHrblZ0jRj3n27q6fbWrP997RDBrTSp/YAg=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.22/MichaelWorkspace-1.2.6.zip" length="103255402" type="application/octet-stream" sparkle:edSignature="LXJSugKhJaY4FMfbLGKuasCDjArJ403dWigBwQ6usdXV/P7KnGBGHrblZ0jRj3n27q6fbWrP997RDBrTSp/YAg=="/>
         </item>
         <item>
             <title>1.2.5</title>
@@ -69,11 +71,11 @@ The Evidence library list appears faster.</p>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>Company records now match Michael&#x27;s list: USA (T or NT), infringement (fully or in part), candidate ranking 1 to 5, in litigation, rejected by law firm, Licensed USA, Europe and Licensed Europe, with filters for each. Earlier answers are kept and shown where they could not be carried over, and a copy of the library is saved before the update changes anything.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.21/MichaelWorkspace-1.2.5.zip" length="103238004" type="application/octet-stream" sparkle:edSignature="mM+iQ4AGc3ryGz69/ceJ2rSGKbGv76uVP0x8dCDt1zbHjZxhhMgBdWbvqIkCY9oPvicTVhfPQt9wAFg2h0pfAg=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.22/MichaelWorkspace-1.2.5.zip" length="103238004" type="application/octet-stream" sparkle:edSignature="mM+iQ4AGc3ryGz69/ceJ2rSGKbGv76uVP0x8dCDt1zbHjZxhhMgBdWbvqIkCY9oPvicTVhfPQt9wAFg2h0pfAg=="/>
         </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: HeX/c70mkPuWEH8mODtjES2aCC0izsnT4j1hcAglYDMsAlTYX47bSJd3bX8wxYo0W6EL3Ce3M9uxYHMhVfBrCw==
-length: 6775
+edSignature: 5zzEiIGgtQvXoB/5hkPHKq+yT557Om3hkFExpJgrGfcETuVz4jbMmUQacF2tYtjt8Al3bzZ1c+4sTeuTB5sgAQ==
+length: 6936
 -->

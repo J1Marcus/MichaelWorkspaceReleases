@@ -6,6 +6,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>PageVault</title>
         <item>
+            <title>1.2.19</title>
+            <pubDate>Wed, 16 Dec 2026 13:34:45 -0500</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>1.2.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>What Is New</h2><p>Word and Excel files are now counted on their own: a record row reads, for example, 2 PDFs, 1 Word document, 1 Excel file. Selecting a Word or Excel file shows its file card right under the toolbar, with no empty grey viewer.</p>
+]]></description>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.19/MichaelWorkspace-1.2.19.zip" length="63653837" type="application/octet-stream" sparkle:edSignature="B90+HcOX4s0k4u9YfRQhNaIo7XibSYxQNLCwsECiSttKtee6/LrloujKNXAVtVhVzTGkDUIVb+REGQ+80LbKBg=="/>
+        </item>
+        <item>
             <title>1.2.18</title>
             <pubDate>Wed, 16 Dec 2026 12:57:15 -0500</pubDate>
             <sparkle:version>26</sparkle:version>
@@ -16,7 +27,7 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 Importer: capture PDFs in an export folder that the capture summary does not list are now imported, and a later import adds captures to the existing record instead of making a second one.
 Bring in missing captures: a new button on the import screen re-reads a Page Vault export and adds only the captures a record is missing, matched on the Page Vault capture number and export folder. It never renames, deletes, overwrites or duplicates anything, and shows a summary at the end.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.18/MichaelWorkspace-1.2.18.zip" length="63652974" type="application/octet-stream" sparkle:edSignature="LOXs+TUTTfCIj5kRwjt+1strtetCGDE/8ArtJlBct5jAHtTkXS5A5z3r2awdvcM03mLPd9U+1R/PjkD7ZpKrAA=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.19/MichaelWorkspace-1.2.18.zip" length="63652974" type="application/octet-stream" sparkle:edSignature="LOXs+TUTTfCIj5kRwjt+1strtetCGDE/8ArtJlBct5jAHtTkXS5A5z3r2awdvcM03mLPd9U+1R/PjkD7ZpKrAA=="/>
         </item>
         <item>
             <title>1.2.17</title>
@@ -27,18 +38,7 @@ Bring in missing captures: a new button on the import screen re-reads a Page Vau
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<h2>What Is New</h2><p>Changes on a record now save by themselves as you make them. Help is now a Help center with search, topics by area and step-by-step articles for every feature. The Record menu on an open record stays inside the window.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.18/MichaelWorkspace-1.2.17.zip" length="63639752" type="application/octet-stream" sparkle:edSignature="jvS+REL7vwMwPUslFoEHi7dbeY1qAz9SThNWppphV33eCAmK5418TMsB1+Usj1/s7RVr3I5cW6cITUMMwhD9Dg=="/>
-        </item>
-        <item>
-            <title>1.2.16</title>
-            <pubDate>Tue, 15 Dec 2026 15:02:50 -0500</pubDate>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>1.2.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>What Is New</h2><p>Add screenshots: open a record and press Add screenshots (also in its Record menu) to add one or more PNG, JPEG or PDF files. Each is kept as you chose it, with its SHA256, shown in the viewer, and listed in the Activity record.</p>
-]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.18/MichaelWorkspace-1.2.16.zip" length="63634406" type="application/octet-stream" sparkle:edSignature="YC+56VlenleeaK0QLN9Ytx1kGgmMED5DhvhihcJzUi4oEelgvXlKXsrA4x9dNK7eQSFd8nMZ1q7TMntVoYdgDg=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.19/MichaelWorkspace-1.2.17.zip" length="63639752" type="application/octet-stream" sparkle:edSignature="jvS+REL7vwMwPUslFoEHi7dbeY1qAz9SThNWppphV33eCAmK5418TMsB1+Usj1/s7RVr3I5cW6cITUMMwhD9Dg=="/>
         </item>
         <item>
             <title>1.2.7</title>
@@ -48,7 +48,7 @@ Bring in missing captures: a new button on the import screen re-reads a Page Vau
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>The web address above each page preview is now a link. Click it to open the site in your browser.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.18/MichaelWorkspace-1.2.7.zip" length="103255175" type="application/octet-stream" sparkle:edSignature="09QrXDvQDGedWNR27/Z7UH7aD9Oe/lRXQBBC/YrTUQqdxwVDIHdZewOuMHL8HAJiRc16hfuIEFDoHy/zJo4ZDA=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.19/MichaelWorkspace-1.2.7.zip" length="103255175" type="application/octet-stream" sparkle:edSignature="09QrXDvQDGedWNR27/Z7UH7aD9Oe/lRXQBBC/YrTUQqdxwVDIHdZewOuMHL8HAJiRc16hfuIEFDoHy/zJo4ZDA=="/>
         </item>
         <item>
             <title>1.2.6</title>
@@ -58,7 +58,7 @@ Bring in missing captures: a new button on the import screen re-reads a Page Vau
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>Evidence records now have quick checkboxes in place of Country and Tags: Texas or not in Texas, infringes fully or in part, candidate ranking 1 to 5, in litigation, rejected by law firm, Licensed USA, Europe and Licensed Europe. Step through records with Previous and Next or the arrow keys, which save as you go. Filter the library by any of these items, or turn on Match all, and export the found records to CSV. Earlier countries and tags are kept and still searchable, and a copy of the library is saved before the update changes anything.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.18/MichaelWorkspace-1.2.6.zip" length="103255402" type="application/octet-stream" sparkle:edSignature="LXJSugKhJaY4FMfbLGKuasCDjArJ403dWigBwQ6usdXV/P7KnGBGHrblZ0jRj3n27q6fbWrP997RDBrTSp/YAg=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.19/MichaelWorkspace-1.2.6.zip" length="103255402" type="application/octet-stream" sparkle:edSignature="LXJSugKhJaY4FMfbLGKuasCDjArJ403dWigBwQ6usdXV/P7KnGBGHrblZ0jRj3n27q6fbWrP997RDBrTSp/YAg=="/>
         </item>
         <item>
             <title>1.2.5</title>
@@ -68,11 +68,11 @@ Bring in missing captures: a new button on the import screen re-reads a Page Vau
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<h2>What Is New</h2><p>Company records now match Michael&#x27;s list: USA (T or NT), infringement (fully or in part), candidate ranking 1 to 5, in litigation, rejected by law firm, Licensed USA, Europe and Licensed Europe, with filters for each. Earlier answers are kept and shown where they could not be carried over, and a copy of the library is saved before the update changes anything.</p>
 ]]></description>
-            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.18/MichaelWorkspace-1.2.5.zip" length="103238004" type="application/octet-stream" sparkle:edSignature="mM+iQ4AGc3ryGz69/ceJ2rSGKbGv76uVP0x8dCDt1zbHjZxhhMgBdWbvqIkCY9oPvicTVhfPQt9wAFg2h0pfAg=="/>
+            <enclosure url="https://github.com/J1Marcus/MichaelWorkspaceReleases/releases/download/v1.2.19/MichaelWorkspace-1.2.5.zip" length="103238004" type="application/octet-stream" sparkle:edSignature="mM+iQ4AGc3ryGz69/ceJ2rSGKbGv76uVP0x8dCDt1zbHjZxhhMgBdWbvqIkCY9oPvicTVhfPQt9wAFg2h0pfAg=="/>
         </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 9+0sZORvt3vGOwvnLKqrrcI520vCloMhRoxa2hikBQxMBLrk/6IH3pn7IK6L75zzEBhgl+R2/DbWpm++kUhiBA==
-length: 7177
+edSignature: VQMGFiCJcpdfFV18f+X2FhLmzeqaQJjD7N2duDtf6mGecak7I8QUQ9FniUIE6baL9nQUHNG+25Zv1dXnow+vBQ==
+length: 7174
 -->
